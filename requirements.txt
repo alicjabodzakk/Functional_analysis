@@ -1,0 +1,6 @@
+pandas
+scipy
+goatools
+openpyxl
+jinja2
+matplotlib
